@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/frequencia", "destination": "https://www.frequenciaempresarial.com.br/", "permanent": true },
-    { "source": "/frequencia/:path*", "destination": "https://www.frequenciaempresarial.com.br/", "permanent": true }
+    { "source": "/frequencia/(.*)", "destination": "https://www.frequenciaempresarial.com.br/", "permanent": true }
   ]
 }
